@@ -1,0 +1,11 @@
+{
+  "name": "mypropinfo",
+  "version": "1.0.0",
+  "description": "Keep your properties on a map and send each one to the right people. Choose what each person sees and for how long, and ask who opened what.",
+  "author": { "name": "Hexatech Hub Solutions LLP" },
+  "homepage": "https://mypropinfo.com/help/connected-apps",
+  "repository": "https://github.com/krishna-404/mypropinfo-mcp",
+  "license": "MIT",
+  "keywords": ["real estate", "property", "map", "brokers", "india", "mcp"],
+  "logo": "assets/logo.png"
+}
